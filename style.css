@@ -1,0 +1,21 @@
+body{
+height: 100%;
+display: grid;
+grid-template-columns: 4fr 2fr;
+gap: 5px;
+margin: auto;
+}
+header{
+    grid-column: 1/span 2;
+background-color: blue;
+}
+section{
+background-color: green;
+}
+aside{
+background-color: chocolate;
+}
+footer{
+        grid-column: 1/span 2;
+background-color: yellow;
+}
